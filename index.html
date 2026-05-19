@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMarket</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+header {
+    background-color: #f7cdcd;
+ padding: 20px;
+ border-bottom: 3px solid #d99c9c;
+}
+header nav a {
+    text-decoration: none;
+    color: #2c3e50;
+    margin-right: 12px;
+}
+header nav a:hover {
+text-decoration: underline;
+color: #0000ff;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.Center {
+    display: flex;
+    gap: 20px;
+    background-image: url('prev.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 420px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    
+    
+}
+footer {
+    border-top: 3px solid #d99c9c;
+    background-color: #f7cdcd;
+    padding: 20px;
+    text-align: center;
+}
+footer a {
+    padding: 6px 10px;
+     text-decoration: none;
+     color: #2d2d3a;
+}
+footer a:hover {
+    text-decoration: underline;
+    color: #0000ff;
+}
+.catalog{
+            margin-top: 20px;
+            background-color: #8e44ad;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            
+        }
+
+.catalog:hover {
+    background-color: #6c2f86;
+    }
+h1 {
+    text-align: center;
+}
+h2 {
+    text-align: center;
+}
+header {
+    text-align: center;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h2>TechMarket</h2>
+       <form>
+        <input type="search" size="40">
+        <button>Поиск</button>
+       </form> 
+       <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="#info">О нас</a>
+        <a href="">Корзина</a>
+        <a href="oplata.html">Способы оплаты</a>
+       </nav> 
+    </header>
+
+    <main>
+        <h1>Добро пожаловать на главную страницу TechMarket!</h1>
+        <section>
+        <h2>Популярные товары</h2>
+        <div class="Center">
+        <a href="catalog.html">
+                <div  class="catalog">Смотреть каталог</div>
+            </a>
+            </div>
+        </section>
+
+        <section>
+        <h2>Акции</h2>
+        <p>Скидка 20% на старые модели до конца недели!</p>
+    </section>
+    </main>
+    <footer>
+    <p id="info">Контакты: <a href="mailto:TechMarket@gmail.com">TechMarket@gmail.com</a>  <a href="tel:+89999999999"> 8 999 999 99 99</a> <a href="form.html">Обратная связь </a></p>
+    <p>&copy; 2026 TechMarket. Все права защищены.</p>
+</footer>
+</body>
+</html>
